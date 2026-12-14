@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" role="img" aria-label="Illustration de Rome avec les arches du Colisée">
+  <rect width="600" height="380" fill="#fbfaf7"/>
+  <rect width="600" height="290" fill="#1f5fa8"/>
+  <circle cx="485" cy="95" r="42" fill="#f2b134"/>
+  <!-- Sol -->
+  <rect x="0" y="290" width="600" height="90" fill="#0c2d4a"/>
+  <!-- Colisée -->
+  <rect x="120" y="145" width="360" height="145" fill="#fbfaf7"/>
+  <rect x="120" y="145" width="230" height="40" fill="#ede9df"/>
+  <!-- Arches -->
+  <rect x="145" y="215" width="34" height="75" rx="17" fill="#0c2d4a"/>
+  <rect x="205" y="215" width="34" height="75" rx="17" fill="#0c2d4a"/>
+  <rect x="265" y="215" width="34" height="75" rx="17" fill="#0c2d4a"/>
+  <rect x="325" y="215" width="34" height="75" rx="17" fill="#0c2d4a"/>
+  <rect x="385" y="215" width="34" height="75" rx="17" fill="#0c2d4a"/>
+  <!-- Pins romains -->
+  <rect x="64" y="220" width="8" height="70" fill="#0c2d4a"/>
+  <ellipse cx="68" cy="212" rx="34" ry="16" fill="#d4301f"/>
+  <rect x="526" y="225" width="8" height="65" fill="#0c2d4a"/>
+  <ellipse cx="530" cy="218" rx="30" ry="14" fill="#d4301f"/>
+</svg>

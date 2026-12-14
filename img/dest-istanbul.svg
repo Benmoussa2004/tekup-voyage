@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" role="img" aria-label="Illustration d'Istanbul avec coupoles, minarets et le Bosphore">
+  <rect width="600" height="380" fill="#1f5fa8"/>
+  <circle cx="485" cy="92" r="42" fill="#f2b134"/>
+  <!-- Eau du Bosphore -->
+  <rect x="0" y="275" width="600" height="105" fill="#0c2d4a"/>
+  <rect x="0" y="275" width="600" height="5" fill="#f2b134"/>
+  <!-- Coupole principale et minarets -->
+  <rect x="195" y="185" width="170" height="90" fill="#fbfaf7"/>
+  <path d="M210 185 A70 60 0 0 1 350 185 Z" fill="#d4301f"/>
+  <rect x="158" y="110" width="18" height="165" fill="#fbfaf7"/>
+  <polygon points="155,110 167,72 179,110" fill="#0c2d4a"/>
+  <rect x="384" y="110" width="18" height="165" fill="#fbfaf7"/>
+  <polygon points="381,110 393,72 405,110" fill="#0c2d4a"/>
+  <!-- Tour de Galata -->
+  <rect x="78" y="145" width="44" height="130" fill="#ede9df"/>
+  <polygon points="73,145 100,102 127,145" fill="#0c2d4a"/>
+  <!-- Bateau sur le Bosphore -->
+  <polygon points="430,320 530,320 515,342 445,342" fill="#fbfaf7"/>
+  <rect x="462" y="302" width="38" height="18" fill="#d4301f"/>
+</svg>
