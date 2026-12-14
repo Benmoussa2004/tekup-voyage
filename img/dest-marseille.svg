@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" role="img" aria-label="Illustration de Marseille avec le Vieux-Port et la basilique sur la colline">
+  <rect width="600" height="380" fill="#1f5fa8"/>
+  <circle cx="118" cy="88" r="38" fill="#f2b134"/>
+  <!-- Colline et basilique -->
+  <polygon points="150,270 300,140 450,270" fill="#ede9df"/>
+  <rect x="275" y="95" width="50" height="60" fill="#fbfaf7"/>
+  <rect x="292" y="65" width="16" height="30" fill="#d4301f"/>
+  <!-- Bâtiments du port -->
+  <rect x="35" y="195" width="90" height="75" fill="#fbfaf7"/>
+  <rect x="35" y="185" width="90" height="12" fill="#d4301f"/>
+  <rect x="465" y="190" width="95" height="80" fill="#fbfaf7"/>
+  <rect x="465" y="180" width="95" height="12" fill="#d4301f"/>
+  <!-- Eau du Vieux-Port -->
+  <rect x="0" y="270" width="600" height="110" fill="#0c2d4a"/>
+  <rect x="170" y="305" width="95" height="20" rx="6" fill="#fbfaf7"/>
+  <rect x="208" y="268" width="4" height="38" fill="#f2b134"/>
+  <rect x="350" y="315" width="110" height="22" rx="6" fill="#f2b134"/>
+</svg>

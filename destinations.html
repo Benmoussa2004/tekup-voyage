@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explorez 8 destinations phares au départ de la Tunisie : Istanbul, Paris, Rome, Dubaï, Le Caire, Marseille, Madrid et Londres.">
+  <title>Destinations — Tekup Voyage</title>
+
+  <!-- Polices Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 et Bootstrap Icons (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Feuille de style dédiée à la page Destinations -->
+  <link rel="stylesheet" href="css/destinations.css">
+</head>
+<body>
+  <!-- Lien d'évitement pour l'accessibilité clavier -->
+  <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
+
+  <!-- Barre de navigation principale -->
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-nuit" aria-label="Navigation principale">
+      <div class="container">
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+          <i class="bi bi-compass-fill text-soleil" aria-hidden="true"></i>
+          <span>Tekup<span class="text-soleil">Voyage</span></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+          aria-controls="menuPrincipal" aria-expanded="false" aria-label="Ouvrir le menu de navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="vols.html">Vols</a></li>
+            <li class="nav-item"><a class="nav-link" href="offres.html">Offres</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="destinations.html">Destinations</a></li>
+            <li class="nav-item"><a class="nav-link" href="omra.html">Omra &amp; Hajj</a></li>
+            <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu-principal">
+    <!-- En-tête de la page -->
+    <section class="page-banner py-4 py-md-5">
+      <div class="container">
+        <p class="banner-kicker mb-1">Carnet de routes</p>
+        <h1 class="banner-title mb-2">8 destinations incontournables</h1>
+        <p class="banner-subtitle mb-0">
+          Des capitales accessibles en moins de 3h30 aux escapades moyen-courrier, retrouvez la meilleure période et les tarifs indicatifs au départ de la Tunisie.
+        </p>
+      </div>
+    </section>
+
+    <!-- Grille des 8 fiches destinations -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <!-- 1. Istanbul -->
+          <div class="col-md-6 col-lg-3">
+            <article class="destination-card h-100 d-flex flex-column">
+              <img src="img/dest-istanbul.svg" alt="Illustration d'Istanbul avec coupoles, minarets et le Bosphore" width="600" height="380" loading="lazy" class="destination-img">
+              <div class="p-3 p-md-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-baseline mb-2">
+                  <h2 class="h4 fw-bold mb-0">Istanbul</h2>
+                  <span class="country-tag">Turquie</span>
+                </div>
+                <p class="small text-muted-custom mb-3 flex-grow-1">
+                  Entre Bosphore, Grand Bazar et quartiers historiques de Sultanahmet et Karaköy. Séjour accessible sans visa pour les Tunisiens.
+                </p>
+                <p class="small mb-2">
+                  <i class="bi bi-sun me-1 text-porte" aria-hidden="true"></i><strong>Meilleure période :</strong> Avril – Juin, Sept. – Oct.
+                </p>
+                <div class="pt-3 border-top d-flex align-items-center justify-content-between">
+                  <div>
+                    <span class="price-label d-block">À partir de</span>
+                    <span class="price-value">740 TND</span>
+                  </div>
+                  <a href="vols.html?to=Istanbul" class="btn btn-sm btn-nuit">Voir les vols</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- 2. Paris -->
+          <div class="col-md-6 col-lg-3">
+            <article class="destination-card h-100 d-flex flex-column">
+              <img src="img/dest-paris.svg" alt="Illustration de Paris avec la Tour Eiffel et les toits parisiens" width="600" height="380" loading="lazy" class="destination-img">
+              <div class="p-3 p-md-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-baseline mb-2">
+                  <h2 class="h4 fw-bold mb-0">Paris</h2>
+                  <span class="country-tag">France</span>
+                </div>
+                <p class="small text-muted-custom mb-3 flex-grow-1">
+                  Musées majeurs, balades sur la Seine et liaisons quotidiennes directes depuis Tunis, Monastir, Djerba et Sfax.
+                </p>
+                <p class="small mb-2">
+                  <i class="bi bi-sun me-1 text-porte" aria-hidden="true"></i><strong>Meilleure période :</strong> Mai – Septembre
+                </p>
+                <div class="pt-3 border-top d-flex align-items-center justify-content-between">
+                  <div>
+                    <span class="price-label d-block">À partir de</span>
+                    <span class="price-value">580 TND</span>
+                  </div>
+                  <a href="vols.html?to=Paris" class="btn btn-sm btn-nuit">Voir les vols</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- 3. Rome -->
+          <div class="col-md-6 col-lg-3">
+            <article class="destination-card h-100 d-flex flex-column">
+              <img src="img/dest-rome.svg" alt="Illustration de Rome avec les arches du Colisée" width="600" height="380" loading="lazy" class="destination-img">
+              <div class="p-3 p-md-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-baseline mb-2">
+                  <h2 class="h4 fw-bold mb-0">Rome</h2>
+                  <span class="country-tag">Italie</span>
+                </div>
+                <p class="small text-muted-custom mb-3 flex-grow-1">
+                  À seulement 1h25 de vol depuis Tunis : Colisée, places baroques et gastronomie italienne pour un long week-end.
+                </p>
+                <p class="small mb-2">
+                  <i class="bi bi-sun me-1 text-porte" aria-hidden="true"></i><strong>Meilleure période :</strong> Mars – Juin, Octobre
+                </p>
+                <div class="pt-3 border-top d-flex align-items-center justify-content-between">
+                  <div>
+                    <span class="price-label d-block">À partir de</span>
+                    <span class="price-value">510 TND</span>
+                  </div>
+                  <a href="vols.html?to=Rome" class="btn btn-sm btn-nuit">Voir les vols</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- 4. Dubaï -->
+          <div class="col-md-6 col-lg-3">
+            <article class="destination-card h-100 d-flex flex-column">
+              <img src="img/dest-dubai.svg" alt="Illustration de Dubaï avec sa ligne d'horizon" width="600" height="380" loading="lazy" class="destination-img">
+              <div class="p-3 p-md-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-baseline mb-2">
+                  <h2 class="h4 fw-bold mb-0">Dubaï</h2>
+                  <span class="country-tag">Émirats</span>
+                </div>
+                <p class="small text-muted-custom mb-3 flex-grow-1">
+                  Architecture moderne, plages de Jumeirah et excursions dans le désert. Assistance visa touristique disponible en agence.
+                </p>
+                <p class="small mb-2">
+                  <i class="bi bi-sun me-1 text-porte" aria-hidden="true"></i><strong>Meilleure période :</strong> Novembre – Mars
+                </p>
+                <div class="pt-3 border-top d-flex align-items-center justify-content-between">
+                  <div>
+                    <span class="price-label d-block">À partir de</span>
+                    <span class="price-value">1 490 TND</span>
+                  </div>
+                  <a href="vols.html?to=Duba%C3%AF" class="btn btn-sm btn-nuit">Voir les vols</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- 5. Le Caire -->
+          <div class="col-md-6 col-lg-3">
+            <article class="destination-card h-100 d-flex flex-column">
+              <img src="img/dest-caire.svg" alt="Illustration du Caire avec les pyramides de Gizeh et le Nil" width="600" height="380" loading="lazy" class="destination-img">
+              <div class="p-3 p-md-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-baseline mb-2">
+                  <h2 class="h4 fw-bold mb-0">Le Caire</h2>
+                  <span class="country-tag">Égypte</span>
+                </div>
+                <p class="small text-muted-custom mb-3 flex-grow-1">
+                  Plateau de Gizeh, souk Khan el-Khalili et croisières d'un soir sur le Nil, en vol direct depuis Tunis-Carthage.
+                </p>
+                <p class="small mb-2">
+                  <i class="bi bi-sun me-1 text-porte" aria-hidden="true"></i><strong>Meilleure période :</strong> Octobre – Avril
+                </p>
+                <div class="pt-3 border-top d-flex align-items-center justify-content-between">
+                  <div>
+                    <span class="price-label d-block">À partir de</span>
+                    <span class="price-value">885 TND</span>
+                  </div>
+                  <a href="vols.html?to=Le%20Caire" class="btn btn-sm btn-nuit">Voir les vols</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- 6. Marseille -->
+          <div class="col-md-6 col-lg-3">
+            <article class="destination-card h-100 d-flex flex-column">
+              <img src="img/dest-marseille.svg" alt="Illustration de Marseille avec le Vieux-Port et sa basilique" width="600" height="380" loading="lazy" class="destination-img">
+              <div class="p-3 p-md-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-baseline mb-2">
+                  <h2 class="h4 fw-bold mb-0">Marseille</h2>
+                  <span class="country-tag">France</span>
+                </div>
+                <p class="small text-muted-custom mb-3 flex-grow-1">
+                  Porte méditerranéenne desservie depuis Tunis, Monastir, Djerba et Sfax. Idéal pour séjours familiaux et visites des Calanques.
+                </p>
+                <p class="small mb-2">
+                  <i class="bi bi-sun me-1 text-porte" aria-hidden="true"></i><strong>Meilleure période :</strong> Mai – Septembre
+                </p>
+                <div class="pt-3 border-top d-flex align-items-center justify-content-between">
+                  <div>
+                    <span class="price-label d-block">À partir de</span>
+                    <span class="price-value">445 TND</span>
+                  </div>
+                  <a href="vols.html?to=Marseille" class="btn btn-sm btn-nuit">Voir les vols</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- 7. Madrid -->
+          <div class="col-md-6 col-lg-3">
+            <article class="destination-card h-100 d-flex flex-column">
+              <img src="img/dest-madrid.svg" alt="Illustration de Madrid avec les arches de la Puerta de Alcalá" width="600" height="380" loading="lazy" class="destination-img">
+              <div class="p-3 p-md-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-baseline mb-2">
+                  <h2 class="h4 fw-bold mb-0">Madrid</h2>
+                  <span class="country-tag">Espagne</span>
+                </div>
+                <p class="small text-muted-custom mb-3 flex-grow-1">
+                  Gran Vía, parc du Retiro et musées du Prado. Vols directs réguliers depuis Tunis en un peu plus de deux heures.
+                </p>
+                <p class="small mb-2">
+                  <i class="bi bi-sun me-1 text-porte" aria-hidden="true"></i><strong>Meilleure période :</strong> Avril – Juin, Sept. – Oct.
+                </p>
+                <div class="pt-3 border-top d-flex align-items-center justify-content-between">
+                  <div>
+                    <span class="price-label d-block">À partir de</span>
+                    <span class="price-value">690 TND</span>
+                  </div>
+                  <a href="vols.html?to=Madrid" class="btn btn-sm btn-nuit">Voir les vols</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- 8. Londres -->
+          <div class="col-md-6 col-lg-3">
+            <article class="destination-card h-100 d-flex flex-column">
+              <img src="img/dest-londres.svg" alt="Illustration de Londres avec les tours du Tower Bridge sur la Tamise" width="600" height="380" loading="lazy" class="destination-img">
+              <div class="p-3 p-md-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-baseline mb-2">
+                  <h2 class="h4 fw-bold mb-0">Londres</h2>
+                  <span class="country-tag">Royaume-Uni</span>
+                </div>
+                <p class="small text-muted-custom mb-3 flex-grow-1">
+                  Quartiers emblématiques de Westminster à Camden, parcs royaux et vols directs au départ de Tunis et Djerba.
+                </p>
+                <p class="small mb-2">
+                  <i class="bi bi-sun me-1 text-porte" aria-hidden="true"></i><strong>Meilleure période :</strong> Mai – Septembre
+                </p>
+                <div class="pt-3 border-top d-flex align-items-center justify-content-between">
+                  <div>
+                    <span class="price-label d-block">À partir de</span>
+                    <span class="price-value">830 TND</span>
+                  </div>
+                  <a href="vols.html?to=Londres" class="btn btn-sm btn-nuit">Voir les vols</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="site-footer bg-nuit text-light pt-5 pb-4 mt-5">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+        <div class="col-lg-4 col-md-6">
+          <h2 class="h5 fw-bold mb-3">Tekup<span class="text-soleil">Voyage</span></h2>
+          <p class="footer-desc mb-3">
+            Agence de voyage tunisienne basée à Tunis. Billetterie aérienne, séjours, Omra &amp; Hajj et assistance voyageur sur mesure.
+          </p>
+          <p class="small text-footer-muted mb-0">
+            Projet universitaire — TEK-UP University. Tarifs affichés en TND à titre indicatif.
+          </p>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h2 class="h6 text-uppercase fw-bold text-soleil mb-3">Coordonnées</h2>
+          <ul class="list-unstyled footer-info small mb-0">
+            <li class="mb-2"><i class="bi bi-geo-alt-fill me-2 text-soleil" aria-hidden="true"></i>18 Avenue Habib Bourguiba, 1001 Tunis</li>
+            <li class="mb-2"><i class="bi bi-clock-fill me-2 text-soleil" aria-hidden="true"></i>Lun – Ven : 08h30 – 18h30 | Sam : 09h00 – 13h00</li>
+            <li class="mb-2"><i class="bi bi-telephone-fill me-2 text-soleil" aria-hidden="true"></i><a href="tel:+21671000123" class="footer-link">+216 71 000 123</a></li>
+            <li><i class="bi bi-envelope-fill me-2 text-soleil" aria-hidden="true"></i><a href="mailto:contact@tekup-voyage.tn" class="footer-link">contact@tekup-voyage.tn</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h2 class="h6 text-uppercase fw-bold text-soleil mb-3">Liens rapides</h2>
+          <ul class="list-unstyled footer-links small mb-0">
+            <li class="mb-1"><a href="index.html" class="footer-link">Accueil</a></li>
+            <li class="mb-1"><a href="vols.html" class="footer-link">Rechercher un vol</a></li>
+            <li class="mb-1"><a href="offres.html" class="footer-link">Offres du moment</a></li>
+            <li class="mb-1"><a href="destinations.html" class="footer-link">Destinations</a></li>
+            <li class="mb-1"><a href="omra.html" class="footer-link">Omra &amp; Hajj</a></li>
+            <li class="mb-1"><a href="services.html" class="footer-link">Services</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h2 class="h6 text-uppercase fw-bold text-soleil mb-3">Réseaux sociaux</h2>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="https://wa.me/21620000123" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Contacter Tekup Voyage sur WhatsApp">
+              <i class="bi bi-whatsapp" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Page Facebook de Tekup Voyage">
+              <i class="bi bi-facebook" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Compte Instagram de Tekup Voyage">
+              <i class="bi bi-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Page LinkedIn de Tekup Voyage">
+              <i class="bi bi-linkedin" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="pt-3 d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 small text-footer-muted">
+        <span>&copy; 2026 Tekup Voyage — Tous droits réservés.</span>
+        <span>Tunis, Tunisie</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Bootstrap 5.3 -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" role="img" aria-label="Illustration de Londres avec les tours du Tower Bridge sur la Tamise">
+  <rect width="600" height="380" fill="#1f5fa8"/>
+  <circle cx="120" cy="90" r="36" fill="#f2b134"/>
+  <!-- Tamise -->
+  <rect x="0" y="285" width="600" height="95" fill="#0c2d4a"/>
+  <!-- Tours du pont -->
+  <rect x="145" y="110" width="62" height="175" fill="#fbfaf7"/>
+  <polygon points="145,110 176,65 207,110" fill="#0c2d4a"/>
+  <rect x="393" y="110" width="62" height="175" fill="#fbfaf7"/>
+  <polygon points="393,110 424,65 455,110" fill="#0c2d4a"/>
+  <!-- Passerelle haute et tablier -->
+  <rect x="207" y="140" width="186" height="18" fill="#fbfaf7"/>
+  <rect x="0" y="238" width="600" height="18" fill="#d4301f"/>
+  <!-- Câbles -->
+  <line x1="20" y1="238" x2="145" y2="128" stroke="#f2b134" stroke-width="5"/>
+  <line x1="580" y1="238" x2="455" y2="128" stroke="#f2b134" stroke-width="5"/>
+</svg>

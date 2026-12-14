@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" role="img" aria-label="Illustration du Caire avec les pyramides de Gizeh et le Nil">
+  <rect width="600" height="380" fill="#fbfaf7"/>
+  <rect width="600" height="275" fill="#0c2d4a"/>
+  <circle cx="470" cy="95" r="44" fill="#f2b134"/>
+  <!-- Pyramides de Gizeh -->
+  <polygon points="75,275 205,115 335,275" fill="#f2b134"/>
+  <polygon points="205,115 335,275 245,275" fill="#d9971d"/>
+  <polygon points="275,275 375,155 475,275" fill="#ede9df"/>
+  <polygon points="375,155 475,275 405,275" fill="#d5cfc2"/>
+  <!-- Le Nil -->
+  <rect x="0" y="275" width="600" height="105" fill="#1f5fa8"/>
+  <rect x="0" y="275" width="600" height="6" fill="#d4301f"/>
+  <!-- Felouque -->
+  <polygon points="410,328 520,328 502,348 428,348" fill="#0c2d4a"/>
+  <polygon points="462,285 462,328 500,328" fill="#fbfaf7"/>
+</svg>
