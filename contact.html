@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contactez Tekup Voyage à Tunis par formulaire, téléphone ou WhatsApp. Coordonnées, carte Google Maps et foire aux questions.">
+  <title>Contact — Tekup Voyage</title>
+
+  <!-- Polices Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 et Bootstrap Icons (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Feuille de style dédiée à la page Contact -->
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+  <!-- Lien d'évitement pour l'accessibilité clavier -->
+  <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
+
+  <!-- Barre de navigation principale -->
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-nuit" aria-label="Navigation principale">
+      <div class="container">
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+          <i class="bi bi-compass-fill text-soleil" aria-hidden="true"></i>
+          <span>Tekup<span class="text-soleil">Voyage</span></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+          aria-controls="menuPrincipal" aria-expanded="false" aria-label="Ouvrir le menu de navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="vols.html">Vols</a></li>
+            <li class="nav-item"><a class="nav-link" href="offres.html">Offres</a></li>
+            <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+            <li class="nav-item"><a class="nav-link" href="omra.html">Omra &amp; Hajj</a></li>
+            <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu-principal">
+    <!-- En-tête de la page -->
+    <section class="page-banner py-4 py-md-5">
+      <div class="container">
+        <p class="banner-kicker mb-1">Échangez avec notre équipe</p>
+        <h1 class="banner-title mb-2">Contacter Tekup Voyage</h1>
+        <p class="banner-subtitle mb-0">
+          Une demande de devis, d'offre promotionnelle ou de rendez-vous en agence à Tunis ? Envoyez-nous un message via le formulaire ou écrivez directement sur WhatsApp.
+        </p>
+      </div>
+    </section>
+
+    <!-- Formulaire + Coordonnées -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <!-- Formulaire de contact Formspree avec validation HTML5 -->
+          <div class="col-lg-7">
+            <div class="contact-card p-4 p-md-5 rounded-3">
+              <h2 class="h4 fw-bold text-nuit mb-2">Envoyer une demande</h2>
+              <p class="small text-muted-custom mb-4">
+                Tous les champs marqués d'un astérisque (*) sont obligatoires. Réponse sous 24 heures ouvrées.
+              </p>
+
+              <!-- Remplacer "remplacer-par-votre-id" par votre véritable identifiant de formulaire Formspree -->
+              <form action="https://formspree.io/f/remplacer-par-votre-id" method="POST" class="row g-3">
+                <div class="col-md-6">
+                  <label for="contact-nom" class="form-label fw-semibold">Nom complet *</label>
+                  <input id="contact-nom" name="nom" type="text" class="form-control" required minlength="2" maxlength="80" placeholder="Ex : Mohamed Amine Ben Moussa">
+                </div>
+
+                <div class="col-md-6">
+                  <label for="contact-email" class="form-label fw-semibold">Adresse e-mail *</label>
+                  <input id="contact-email" name="email" type="email" class="form-control" required placeholder="exemple@domaine.tn">
+                </div>
+
+                <div class="col-md-6">
+                  <label for="contact-telephone" class="form-label fw-semibold">Téléphone *</label>
+                  <input id="contact-telephone" name="telephone" type="tel" class="form-control" required pattern="[+0-9\s\-]{8,20}" placeholder="+216 20 000 000">
+                </div>
+
+                <div class="col-md-6">
+                  <label for="contact-objet" class="form-label fw-semibold">Objet de la demande</label>
+                  <select id="contact-objet" name="objet" class="form-select">
+                    <option value="Renseignement général">Renseignement général</option>
+                    <option value="Demande d'offre promotionnelle">Demande d'offre promotionnelle</option>
+                    <option value="Billetterie / Vol">Billetterie / Vol</option>
+                    <option value="Omra & Hajj">Omra &amp; Hajj</option>
+                    <option value="Visa / Assurance / Hôtel">Visa / Assurance / Hôtel</option>
+                  </select>
+                </div>
+
+                <div class="col-12">
+                  <label for="contact-message" class="form-label fw-semibold">Message *</label>
+                  <textarea id="contact-message" name="message" rows="5" class="form-control" required minlength="10" maxlength="1500" placeholder="Précisez vos dates, le nombre de passagers et votre destination souhaitée..."></textarea>
+                </div>
+
+                <div class="col-12 d-flex flex-wrap gap-3 align-items-center pt-2">
+                  <button type="submit" class="btn btn-harissa fw-semibold px-4 py-2">
+                    <i class="bi bi-send-fill me-2" aria-hidden="true"></i>Envoyer le message
+                  </button>
+                  <a href="https://wa.me/21620000123?text=Bonjour%20Tekup%20Voyage%2C%20je%20souhaite%20vous%20contacter." target="_blank" rel="noopener noreferrer" class="btn btn-outline-nuit px-4 py-2">
+                    <i class="bi bi-whatsapp me-2" aria-hidden="true"></i>Écrire sur WhatsApp
+                  </a>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- Coordonnées + Carte Google Maps -->
+          <div class="col-lg-5">
+            <aside class="info-card p-4 rounded-3 mb-4">
+              <h2 class="h5 fw-bold text-nuit mb-3">Coordonnées de l'agence</h2>
+              <ul class="list-unstyled mb-0 contact-list">
+                <li class="mb-3 d-flex gap-3">
+                  <i class="bi bi-geo-alt-fill text-porte fs-5" aria-hidden="true"></i>
+                  <div>
+                    <strong class="d-block">Adresse</strong>
+                    <span>18 Avenue Habib Bourguiba, 1001 Tunis, Tunisie</span>
+                  </div>
+                </li>
+                <li class="mb-3 d-flex gap-3">
+                  <i class="bi bi-clock-fill text-porte fs-5" aria-hidden="true"></i>
+                  <div>
+                    <strong class="d-block">Horaires d'ouverture</strong>
+                    <span>Lundi – Vendredi : 08h30 – 18h30</span><br>
+                    <span>Samedi : 09h00 – 13h00</span>
+                  </div>
+                </li>
+                <li class="mb-3 d-flex gap-3">
+                  <i class="bi bi-telephone-fill text-porte fs-5" aria-hidden="true"></i>
+                  <div>
+                    <strong class="d-block">Téléphone &amp; WhatsApp</strong>
+                    <a href="tel:+21671000123" class="contact-link">+216 71 000 123</a> &bull;
+                    <a href="https://wa.me/21620000123" target="_blank" rel="noopener noreferrer" class="contact-link">+216 20 000 123</a>
+                  </div>
+                </li>
+                <li class="d-flex gap-3">
+                  <i class="bi bi-envelope-fill text-porte fs-5" aria-hidden="true"></i>
+                  <div>
+                    <strong class="d-block">E-mail</strong>
+                    <a href="mailto:contact@tekup-voyage.tn" class="contact-link">contact@tekup-voyage.tn</a>
+                  </div>
+                </li>
+              </ul>
+            </aside>
+
+            <!-- Carte Google Maps en iframe -->
+            <div class="map-card rounded-3 overflow-hidden">
+              <iframe
+                title="Carte Google Maps de l'agence Tekup Voyage à Tunis"
+                src="https://www.google.com/maps?q=Avenue+Habib+Bourguiba,+Tunis,+Tunisie&output=embed"
+                width="600"
+                height="300"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ en accordéon Bootstrap -->
+    <section class="py-5 section-faq">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <div class="mb-4">
+              <p class="section-eyebrow mb-1">Aide rapide</p>
+              <h2 class="section-heading mb-0">Questions fréquentes</h2>
+            </div>
+
+            <div class="accordion" id="faqContact">
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqC1" aria-expanded="true" aria-controls="faqC1">
+                    Comment confirmer une réservation vue sur la page Vols ?
+                  </button>
+                </h3>
+                <div id="faqC1" class="accordion-collapse collapse show" data-bs-parent="#faqContact">
+                  <div class="accordion-body">
+                    Cliquez sur « Réserver » en face du vol choisi : WhatsApp s'ouvre avec un message pré-rempli contenant le numéro de vol, la date et le nombre de passagers. Un conseiller vérifie la disponibilité en temps réel et vous transmet la marche à suivre.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqC2" aria-expanded="false" aria-controls="faqC2">
+                    Quels moyens de paiement acceptez-vous en agence ?
+                  </button>
+                </h3>
+                <div id="faqC2" class="accordion-collapse collapse" data-bs-parent="#faqContact">
+                  <div class="accordion-body">
+                    Nous acceptons les paiements en dinars tunisiens (espèces dans la limite légale, carte bancaire tunisienne, chèque certifié et virement bancaire) directement à notre bureau de Tunis.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqC3" aria-expanded="false" aria-controls="faqC3">
+                    Les tarifs affichés sur le site incluent-ils les taxes d'aéroport ?
+                  </button>
+                </h3>
+                <div id="faqC3" class="accordion-collapse collapse" data-bs-parent="#faqContact">
+                  <div class="accordion-body">
+                    Les prix affichés sont des tarifs indicatifs en TND incluant les taxes de base, mais ils peuvent évoluer selon la date exacte de départ, la classe tarifaire restante et les options de bagages en soute.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="site-footer bg-nuit text-light pt-5 pb-4 mt-5">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+        <div class="col-lg-4 col-md-6">
+          <h2 class="h5 fw-bold mb-3">Tekup<span class="text-soleil">Voyage</span></h2>
+          <p class="footer-desc mb-3">
+            Agence de voyage tunisienne basée à Tunis. Billetterie aérienne, séjours, Omra &amp; Hajj et assistance voyageur sur mesure.
+          </p>
+          <p class="small text-footer-muted mb-0">
+            Projet universitaire — TEK-UP University. Tarifs affichés en TND à titre indicatif.
+          </p>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h2 class="h6 text-uppercase fw-bold text-soleil mb-3">Coordonnées</h2>
+          <ul class="list-unstyled footer-info small mb-0">
+            <li class="mb-2"><i class="bi bi-geo-alt-fill me-2 text-soleil" aria-hidden="true"></i>18 Avenue Habib Bourguiba, 1001 Tunis</li>
+            <li class="mb-2"><i class="bi bi-clock-fill me-2 text-soleil" aria-hidden="true"></i>Lun – Ven : 08h30 – 18h30 | Sam : 09h00 – 13h00</li>
+            <li class="mb-2"><i class="bi bi-telephone-fill me-2 text-soleil" aria-hidden="true"></i><a href="tel:+21671000123" class="footer-link">+216 71 000 123</a></li>
+            <li><i class="bi bi-envelope-fill me-2 text-soleil" aria-hidden="true"></i><a href="mailto:contact@tekup-voyage.tn" class="footer-link">contact@tekup-voyage.tn</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h2 class="h6 text-uppercase fw-bold text-soleil mb-3">Liens rapides</h2>
+          <ul class="list-unstyled footer-links small mb-0">
+            <li class="mb-1"><a href="index.html" class="footer-link">Accueil</a></li>
+            <li class="mb-1"><a href="vols.html" class="footer-link">Rechercher un vol</a></li>
+            <li class="mb-1"><a href="offres.html" class="footer-link">Offres du moment</a></li>
+            <li class="mb-1"><a href="destinations.html" class="footer-link">Destinations</a></li>
+            <li class="mb-1"><a href="omra.html" class="footer-link">Omra &amp; Hajj</a></li>
+            <li class="mb-1"><a href="services.html" class="footer-link">Services</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h2 class="h6 text-uppercase fw-bold text-soleil mb-3">Réseaux sociaux</h2>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="https://wa.me/21620000123" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Contacter Tekup Voyage sur WhatsApp">
+              <i class="bi bi-whatsapp" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Page Facebook de Tekup Voyage">
+              <i class="bi bi-facebook" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Compte Instagram de Tekup Voyage">
+              <i class="bi bi-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Page LinkedIn de Tekup Voyage">
+              <i class="bi bi-linkedin" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="pt-3 d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 small text-footer-muted">
+        <span>&copy; 2026 Tekup Voyage — Tous droits réservés.</span>
+        <span>Tunis, Tunisie</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Bootstrap 5.3 (navigation mobile et accordéon FAQ) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

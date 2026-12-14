@@ -1,0 +1,256 @@
+/* ==========================================================================
+   Feuille de style indépendante — Page Contact (contact.html)
+   ========================================================================== */
+
+:root {
+  --tv-nuit: #0c2d4a;
+  --tv-porte: #1f5fa8;
+  --tv-harissa: #d4301f;
+  --tv-soleil: #f2b134;
+  --tv-fond: #fbfaf7;
+  --tv-texte: #1b2733;
+  --tv-bordure: #d8d3c8;
+  --tv-muted: #4c5b6b;
+}
+
+body {
+  background-color: var(--tv-fond);
+  color: var(--tv-texte);
+  font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+  font-family: "Bricolage Grotesque", system-ui, -apple-system, sans-serif;
+}
+
+:focus-visible {
+  outline: 3px solid var(--tv-soleil);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background-color: var(--tv-soleil);
+  color: var(--tv-nuit);
+  font-weight: 700;
+  padding: 0.65rem 1rem;
+  z-index: 2000;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 0.75rem;
+  top: 0.75rem;
+}
+
+.bg-nuit {
+  background-color: var(--tv-nuit);
+}
+
+.text-soleil {
+  color: var(--tv-soleil);
+}
+
+.text-porte {
+  color: var(--tv-porte);
+}
+
+.text-nuit {
+  color: var(--tv-nuit);
+}
+
+.text-muted-custom {
+  color: var(--tv-muted);
+}
+
+/* Barre de navigation */
+.site-header .navbar {
+  border-bottom: 3px solid var(--tv-soleil);
+}
+
+.site-header .navbar-brand {
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+}
+
+.site-header .nav-link {
+  color: #e6edf5;
+  font-weight: 500;
+  padding: 0.5rem 0.85rem;
+  border-radius: 0.35rem;
+}
+
+.site-header .nav-link:hover {
+  color: var(--tv-soleil);
+}
+
+.site-header .nav-link.active {
+  background-color: var(--tv-porte);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Bannière */
+.page-banner {
+  background-color: var(--tv-nuit);
+  color: #ffffff;
+  border-bottom: 4px solid var(--tv-porte);
+}
+
+.banner-kicker {
+  color: var(--tv-soleil);
+  font-weight: 700;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.banner-title {
+  font-size: clamp(1.75rem, 3vw, 2.4rem);
+  font-weight: 800;
+}
+
+.banner-subtitle {
+  color: #dce6f2;
+  max-width: 62ch;
+}
+
+/* Formulaire et informations */
+.contact-card,
+.info-card {
+  background-color: #ffffff;
+  border: 1px solid var(--tv-bordure);
+  border-top: 4px solid var(--tv-porte);
+}
+
+.contact-card .form-label {
+  color: var(--tv-nuit);
+  font-size: 0.9rem;
+}
+
+.contact-link {
+  color: var(--tv-porte);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-link:hover {
+  text-decoration: underline;
+  color: var(--tv-harissa);
+}
+
+/* Carte Google Maps */
+.map-card {
+  border: 1px solid var(--tv-bordure);
+  background-color: #ffffff;
+}
+
+.map-card iframe {
+  display: block;
+  width: 100%;
+  height: 290px;
+  border: 0;
+}
+
+/* Boutons */
+.btn-harissa {
+  background-color: var(--tv-harissa);
+  color: #ffffff;
+  border: 1px solid var(--tv-harissa);
+}
+
+.btn-harissa:hover {
+  background-color: #b82617;
+  border-color: #b82617;
+  color: #ffffff;
+}
+
+.btn-outline-nuit {
+  color: var(--tv-nuit);
+  border: 1px solid var(--tv-nuit);
+  background-color: transparent;
+}
+
+.btn-outline-nuit:hover {
+  background-color: var(--tv-nuit);
+  color: #ffffff;
+}
+
+/* Section FAQ */
+.section-faq {
+  background-color: #f3f0e8;
+  border-top: 1px solid var(--tv-bordure);
+}
+
+.section-eyebrow {
+  color: var(--tv-porte);
+  font-weight: 700;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.section-heading {
+  font-size: clamp(1.45rem, 2.4vw, 2rem);
+  font-weight: 700;
+  color: var(--tv-nuit);
+}
+
+.accordion-item {
+  border-color: var(--tv-bordure);
+}
+
+.accordion-button {
+  font-weight: 600;
+  color: var(--tv-nuit);
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #eef3f9;
+  color: var(--tv-nuit);
+}
+
+/* Pied de page */
+.site-footer {
+  border-top: 4px solid var(--tv-soleil);
+}
+
+.footer-desc,
+.footer-info {
+  color: #dce6f2;
+}
+
+.text-footer-muted {
+  color: #b7c6d8;
+}
+
+.footer-link {
+  color: #dce6f2;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: var(--tv-soleil);
+  text-decoration: underline;
+}
+
+.social-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 0.35rem;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.social-btn:hover {
+  background-color: var(--tv-soleil);
+  border-color: var(--tv-soleil);
+  color: var(--tv-nuit);
+}
