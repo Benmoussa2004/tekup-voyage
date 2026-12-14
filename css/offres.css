@@ -1,0 +1,252 @@
+/* ==========================================================================
+   Feuille de style indépendante — Page Offres (offres.html)
+   ========================================================================== */
+
+:root {
+  --tv-nuit: #0c2d4a;
+  --tv-porte: #1f5fa8;
+  --tv-harissa: #d4301f;
+  --tv-soleil: #f2b134;
+  --tv-fond: #fbfaf7;
+  --tv-texte: #1b2733;
+  --tv-bordure: #d8d3c8;
+  --tv-muted: #4c5b6b;
+}
+
+body {
+  background-color: var(--tv-fond);
+  color: var(--tv-texte);
+  font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+  font-family: "Bricolage Grotesque", system-ui, -apple-system, sans-serif;
+}
+
+:focus-visible {
+  outline: 3px solid var(--tv-soleil);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background-color: var(--tv-soleil);
+  color: var(--tv-nuit);
+  font-weight: 700;
+  padding: 0.65rem 1rem;
+  z-index: 2000;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 0.75rem;
+  top: 0.75rem;
+}
+
+.bg-nuit {
+  background-color: var(--tv-nuit);
+}
+
+.text-soleil {
+  color: var(--tv-soleil);
+}
+
+.text-porte {
+  color: var(--tv-porte);
+}
+
+.text-nuit {
+  color: var(--tv-nuit);
+}
+
+.text-muted-custom {
+  color: var(--tv-muted);
+}
+
+/* Barre de navigation */
+.site-header .navbar {
+  border-bottom: 3px solid var(--tv-soleil);
+}
+
+.site-header .navbar-brand {
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+}
+
+.site-header .nav-link {
+  color: #e6edf5;
+  font-weight: 500;
+  padding: 0.5rem 0.85rem;
+  border-radius: 0.35rem;
+}
+
+.site-header .nav-link:hover {
+  color: var(--tv-soleil);
+}
+
+.site-header .nav-link.active {
+  background-color: var(--tv-porte);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Bannière */
+.page-banner {
+  background-color: var(--tv-nuit);
+  color: #ffffff;
+  border-bottom: 4px solid var(--tv-porte);
+}
+
+.banner-kicker {
+  color: var(--tv-soleil);
+  font-weight: 700;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.banner-title {
+  font-size: clamp(1.75rem, 3vw, 2.4rem);
+  font-weight: 800;
+}
+
+.banner-subtitle {
+  color: #dce6f2;
+  max-width: 60ch;
+}
+
+/* Cartes d'offres */
+.offer-card {
+  background-color: #ffffff;
+  border: 1px solid var(--tv-bordure);
+  border-top: 4px solid var(--tv-porte);
+  border-radius: 0.5rem;
+}
+
+.offer-featured {
+  border-top: 4px solid var(--tv-harissa);
+  background-color: #fffdf8;
+}
+
+.discount-badge {
+  display: inline-block;
+  background-color: var(--tv-harissa);
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 0.9rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 0.25rem;
+}
+
+.route-tag {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--tv-nuit);
+  background-color: #eef3f9;
+  padding: 0.25rem 0.6rem;
+  border-radius: 0.25rem;
+}
+
+.offer-meta li + li {
+  margin-top: 0.4rem;
+}
+
+.old-price {
+  color: var(--tv-muted);
+  text-decoration: line-through;
+  font-size: 0.88rem;
+}
+
+.new-price {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 800;
+  font-size: 1.45rem;
+  color: var(--tv-nuit);
+}
+
+/* Boutons */
+.btn-harissa {
+  background-color: var(--tv-harissa);
+  color: #ffffff;
+  border: 1px solid var(--tv-harissa);
+}
+
+.btn-harissa:hover {
+  background-color: #b82617;
+  border-color: #b82617;
+  color: #ffffff;
+}
+
+.btn-nuit {
+  background-color: var(--tv-nuit);
+  color: #ffffff;
+  border: 1px solid var(--tv-nuit);
+}
+
+.btn-nuit:hover {
+  background-color: var(--tv-porte);
+  border-color: var(--tv-porte);
+  color: #ffffff;
+}
+
+.btn-outline-porte {
+  color: var(--tv-porte);
+  border: 1px solid var(--tv-porte);
+  background-color: transparent;
+}
+
+.btn-outline-porte:hover {
+  background-color: var(--tv-porte);
+  color: #ffffff;
+}
+
+.info-note {
+  background-color: #ffffff;
+  border: 1px solid var(--tv-bordure);
+  border-left: 4px solid var(--tv-soleil);
+}
+
+/* Pied de page */
+.site-footer {
+  border-top: 4px solid var(--tv-soleil);
+}
+
+.footer-desc,
+.footer-info {
+  color: #dce6f2;
+}
+
+.text-footer-muted {
+  color: #b7c6d8;
+}
+
+.footer-link {
+  color: #dce6f2;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: var(--tv-soleil);
+  text-decoration: underline;
+}
+
+.social-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 0.35rem;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.social-btn:hover {
+  background-color: var(--tv-soleil);
+  border-color: var(--tv-soleil);
+  color: var(--tv-nuit);
+}
