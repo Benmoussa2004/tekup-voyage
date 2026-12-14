@@ -1,0 +1,323 @@
+/* ==========================================================================
+   Feuille de style indépendante — Page Omra & Hajj (omra.html)
+   ========================================================================== */
+
+:root {
+  --tv-nuit: #0c2d4a;
+  --tv-porte: #1f5fa8;
+  --tv-harissa: #d4301f;
+  --tv-soleil: #f2b134;
+  --tv-fond: #fbfaf7;
+  --tv-texte: #1b2733;
+  --tv-bordure: #d8d3c8;
+  --tv-muted: #4c5b6b;
+}
+
+body {
+  background-color: var(--tv-fond);
+  color: var(--tv-texte);
+  font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+  font-family: "Bricolage Grotesque", system-ui, -apple-system, sans-serif;
+}
+
+:focus-visible {
+  outline: 3px solid var(--tv-soleil);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background-color: var(--tv-soleil);
+  color: var(--tv-nuit);
+  font-weight: 700;
+  padding: 0.65rem 1rem;
+  z-index: 2000;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 0.75rem;
+  top: 0.75rem;
+}
+
+.bg-nuit {
+  background-color: var(--tv-nuit);
+}
+
+.text-soleil {
+  color: var(--tv-soleil);
+}
+
+.text-porte {
+  color: var(--tv-porte);
+}
+
+.text-nuit {
+  color: var(--tv-nuit);
+}
+
+.text-muted-custom {
+  color: var(--tv-muted);
+}
+
+/* Barre de navigation */
+.site-header .navbar {
+  border-bottom: 3px solid var(--tv-soleil);
+}
+
+.site-header .navbar-brand {
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+}
+
+.site-header .nav-link {
+  color: #e6edf5;
+  font-weight: 500;
+  padding: 0.5rem 0.85rem;
+  border-radius: 0.35rem;
+}
+
+.site-header .nav-link:hover {
+  color: var(--tv-soleil);
+}
+
+.site-header .nav-link.active {
+  background-color: var(--tv-porte);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Bannière */
+.page-banner {
+  background-color: var(--tv-nuit);
+  color: #ffffff;
+  border-bottom: 4px solid var(--tv-porte);
+}
+
+.banner-kicker {
+  color: var(--tv-soleil);
+  font-weight: 700;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.banner-title {
+  font-size: clamp(1.75rem, 3vw, 2.4rem);
+  font-weight: 800;
+}
+
+.banner-subtitle {
+  color: #dce6f2;
+  max-width: 62ch;
+}
+
+.section-eyebrow {
+  color: var(--tv-porte);
+  font-weight: 700;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.section-heading {
+  font-size: clamp(1.45rem, 2.4vw, 2rem);
+  font-weight: 700;
+  color: var(--tv-nuit);
+}
+
+/* Packages Omra */
+.package-card {
+  background-color: #ffffff;
+  border: 1px solid var(--tv-bordure);
+  border-top: 4px solid var(--tv-porte);
+  border-radius: 0.5rem;
+}
+
+.package-confort {
+  border-top-color: var(--tv-soleil);
+}
+
+.badge-omra {
+  display: inline-block;
+  background-color: var(--tv-nuit);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.25rem 0.6rem;
+  border-radius: 0.25rem;
+}
+
+.badge-soleil {
+  background-color: var(--tv-soleil);
+  color: var(--tv-nuit);
+}
+
+.package-specs {
+  margin: 0;
+}
+
+.spec-row {
+  padding: 0.45rem 0;
+  border-bottom: 1px solid #ece8de;
+}
+
+.spec-row dt {
+  font-weight: 700;
+  color: var(--tv-nuit);
+  margin-bottom: 0.1rem;
+}
+
+.spec-row dd {
+  margin-bottom: 0;
+  color: var(--tv-muted);
+}
+
+.programme-box {
+  background-color: #f6f4ee;
+  border-left: 3px solid var(--tv-porte);
+  border-radius: 0.35rem;
+}
+
+.package-price {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 800;
+  font-size: 1.4rem;
+  color: var(--tv-nuit);
+}
+
+/* Section Hajj */
+.section-hajj {
+  background-color: #f3f0e8;
+  border-top: 1px solid var(--tv-bordure);
+  border-bottom: 1px solid var(--tv-bordure);
+}
+
+.hajj-panel {
+  background-color: var(--tv-nuit);
+  border-left: 6px solid var(--tv-soleil);
+}
+
+.badge-hajj {
+  display: inline-block;
+  background-color: var(--tv-soleil);
+  color: var(--tv-nuit);
+  font-weight: 800;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.25rem 0.65rem;
+  border-radius: 0.25rem;
+}
+
+.hajj-price-box {
+  background-color: #133b5e;
+  border: 1px solid rgba(242, 177, 52, 0.4);
+}
+
+.hajj-price {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 800;
+  font-size: 1.85rem;
+  color: var(--tv-soleil);
+}
+
+/* Boutons */
+.btn-nuit {
+  background-color: var(--tv-nuit);
+  color: #ffffff;
+  border: 1px solid var(--tv-nuit);
+}
+
+.btn-nuit:hover {
+  background-color: var(--tv-porte);
+  border-color: var(--tv-porte);
+  color: #ffffff;
+}
+
+.btn-harissa {
+  background-color: var(--tv-harissa);
+  color: #ffffff;
+  border: 1px solid var(--tv-harissa);
+}
+
+.btn-harissa:hover {
+  background-color: #b82617;
+  border-color: #b82617;
+  color: #ffffff;
+}
+
+.btn-soleil {
+  background-color: var(--tv-soleil);
+  color: var(--tv-nuit);
+  border: 1px solid var(--tv-soleil);
+}
+
+.btn-soleil:hover {
+  background-color: #df9f22;
+  border-color: #df9f22;
+  color: var(--tv-nuit);
+}
+
+/* Accordéon FAQ */
+.accordion-item {
+  border-color: var(--tv-bordure);
+}
+
+.accordion-button {
+  font-weight: 600;
+  color: var(--tv-nuit);
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #eef3f9;
+  color: var(--tv-nuit);
+}
+
+/* Pied de page */
+.site-footer {
+  border-top: 4px solid var(--tv-soleil);
+}
+
+.footer-desc,
+.footer-info {
+  color: #dce6f2;
+}
+
+.text-footer-muted {
+  color: #b7c6d8;
+}
+
+.footer-link {
+  color: #dce6f2;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: var(--tv-soleil);
+  text-decoration: underline;
+}
+
+.social-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 0.35rem;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.social-btn:hover {
+  background-color: var(--tv-soleil);
+  border-color: var(--tv-soleil);
+  color: var(--tv-nuit);
+}
