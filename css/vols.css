@@ -17,10 +17,17 @@
 }
 
 body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
   background-color: var(--tv-fond);
   color: var(--tv-texte);
   font-family: "DM Sans", system-ui, -apple-system, sans-serif;
   line-height: 1.6;
+}
+
+main {
+  flex: 1 0 auto;
 }
 
 h1, h2, h3, h4, .navbar-brand {
@@ -28,6 +35,14 @@ h1, h2, h3, h4, .navbar-brand {
 }
 
 :focus-visible {
+  outline: 3px solid var(--tv-porte);
+  outline-offset: 2px;
+}
+
+.site-header :focus-visible,
+.site-footer :focus-visible,
+.page-banner :focus-visible,
+.board-wrapper :focus-visible {
   outline: 3px solid var(--tv-soleil);
   outline-offset: 2px;
 }
