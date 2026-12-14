@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tekup Voyage — Agence de voyage tunisienne à Tunis : billets d'avion au départ de la Tunisie, offres promotionnelles, destinations, Omra &amp; Hajj et services sur mesure.">
+  <title>Tekup Voyage — Agence de voyage en Tunisie</title>
+
+  <!-- Polices Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 et Bootstrap Icons (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Feuille de style dédiée à la page d'accueil -->
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+  <!-- Lien d'évitement pour l'accessibilité clavier -->
+  <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
+
+  <!-- Barre de navigation principale -->
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-nuit" aria-label="Navigation principale">
+      <div class="container">
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+          <i class="bi bi-compass-fill text-soleil" aria-hidden="true"></i>
+          <span>Tekup<span class="text-soleil">Voyage</span></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+          aria-controls="menuPrincipal" aria-expanded="false" aria-label="Ouvrir le menu de navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-1">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="vols.html">Vols</a></li>
+            <li class="nav-item"><a class="nav-link" href="offres.html">Offres</a></li>
+            <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+            <li class="nav-item"><a class="nav-link" href="omra.html">Omra &amp; Hajj</a></li>
+            <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu-principal">
+    <!-- Section Hero avec accroche et formulaire de recherche GET vers vols.html -->
+    <section class="hero-section py-5">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-6">
+            <p class="hero-kicker mb-2">
+              <i class="bi bi-geo-alt-fill me-1" aria-hidden="true"></i> Agence basée à Tunis &bull; Départs Tunisie
+            </p>
+            <h1 class="hero-title mb-3">
+              Vos départs depuis la Tunisie, clairs et sans surprise.
+            </h1>
+            <p class="hero-subtitle mb-4">
+              Comparez les vols au départ de Tunis, Monastir, Djerba et Sfax, profitez de nos offres tarifaires en TND et réservez directement par WhatsApp ou avec nos conseillers.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="vols.html" class="btn btn-soleil fw-semibold px-4 py-2">
+                <i class="bi bi-airplane-fill me-2" aria-hidden="true"></i>Voir le tableau des vols
+              </a>
+              <a href="https://wa.me/21620000123?text=Bonjour%20Tekup%20Voyage%2C%20je%20souhaite%20un%20renseignement%20pour%20un%20voyage." target="_blank" rel="noopener noreferrer" class="btn btn-outline-light px-4 py-2">
+                <i class="bi bi-whatsapp me-2" aria-hidden="true"></i>Conseiller WhatsApp
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <figure class="hero-visual mb-0">
+              <img src="img/hero-tunis.svg" alt="Illustration d'une porte bleue tunisienne face à la Méditerranée et d'un avion au décollage" width="800" height="520" class="img-fluid rounded-3 border border-light border-opacity-25">
+            </figure>
+          </div>
+        </div>
+
+        <!-- Formulaire de recherche rapide envoyé en GET vers vols.html -->
+        <div class="search-panel mt-5 p-4 rounded-3">
+          <h2 class="h5 fw-bold text-nuit mb-3">
+            <i class="bi bi-search me-2 text-porte" aria-hidden="true"></i>Rechercher un vol au départ de la Tunisie
+          </h2>
+          <form action="vols.html" method="GET" class="row g-3 align-items-end">
+            <div class="col-sm-6 col-lg-3">
+              <label for="accueil-from" class="form-label fw-semibold">Ville de départ</label>
+              <select id="accueil-from" name="from" class="form-select">
+                <option value="">Tous les aéroports</option>
+                <option value="Tunis">Tunis (TUN)</option>
+                <option value="Monastir">Monastir (MIR)</option>
+                <option value="Djerba">Djerba (DJE)</option>
+                <option value="Sfax">Sfax (SFA)</option>
+              </select>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+              <label for="accueil-to" class="form-label fw-semibold">Destination</label>
+              <select id="accueil-to" name="to" class="form-select">
+                <option value="">Toutes les destinations</option>
+                <option value="Istanbul">Istanbul</option>
+                <option value="Paris">Paris</option>
+                <option value="Rome">Rome</option>
+                <option value="Dubaï">Dubaï</option>
+                <option value="Le Caire">Le Caire</option>
+                <option value="Marseille">Marseille</option>
+                <option value="Madrid">Madrid</option>
+                <option value="Londres">Londres</option>
+              </select>
+            </div>
+            <div class="col-sm-6 col-lg-2">
+              <label for="accueil-date" class="form-label fw-semibold">Date souhaitée</label>
+              <input id="accueil-date" name="date" type="date" class="form-control">
+            </div>
+            <div class="col-sm-6 col-lg-2">
+              <label for="accueil-passagers" class="form-label fw-semibold">Passagers</label>
+              <input id="accueil-passagers" name="passagers" type="number" min="1" max="9" value="1" class="form-control">
+            </div>
+            <div class="col-12 col-lg-2 d-grid">
+              <button type="submit" class="btn btn-harissa fw-semibold py-2">
+                <i class="bi bi-arrow-right-circle me-1" aria-hidden="true"></i>Trouver
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Aperçu de 3 offres du moment -->
+    <section class="py-5 section-offres">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-2 mb-4">
+          <div>
+            <p class="section-eyebrow mb-1">Promotions sélectionnées</p>
+            <h2 class="section-heading mb-0">Aperçu de nos offres du moment</h2>
+          </div>
+          <a href="offres.html" class="link-editorial fw-semibold">
+            Toutes les 6 offres <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <article class="offre-box h-100 p-4 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge-remise">-20%</span>
+                <span class="small text-muted-custom">Tunis &rarr; Istanbul</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Escapade Bosphore 5 jours</h3>
+              <p class="small flex-grow-1 mb-3">
+                Vol aller-retour direct avec bagage en soute 23 kg et transfert aéroport inclus à l'arrivée.
+              </p>
+              <div class="d-flex align-items-baseline justify-content-between pt-3 border-top">
+                <div>
+                  <span class="old-price me-2">1 150 TND</span>
+                  <span class="new-price">920 TND</span>
+                </div>
+                <a href="offres.html" class="btn btn-sm btn-outline-porte">Détails</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article class="offre-box h-100 p-4 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge-remise">-15%</span>
+                <span class="small text-muted-custom">Djerba &rarr; Paris</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Week-end Printemps à Paris</h3>
+              <p class="small flex-grow-1 mb-3">
+                Tarif spécial jeunes actifs et familles au départ de Djerba et Tunis vers Paris-Orly.
+              </p>
+              <div class="d-flex align-items-baseline justify-content-between pt-3 border-top">
+                <div>
+                  <span class="old-price me-2">890 TND</span>
+                  <span class="new-price">755 TND</span>
+                </div>
+                <a href="offres.html" class="btn btn-sm btn-outline-porte">Détails</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article class="offre-box h-100 p-4 d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge-remise">-18%</span>
+                <span class="small text-muted-custom">Tunis &rarr; Le Caire</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Séjour Culturel au Caire</h3>
+              <p class="small flex-grow-1 mb-3">
+                Billet aller-retour EgyptAir et assistance formalités d'entrée pour découvrir Gizeh et le Nil.
+              </p>
+              <div class="d-flex align-items-baseline justify-content-between pt-3 border-top">
+                <div>
+                  <span class="old-price me-2">1 080 TND</span>
+                  <span class="new-price">885 TND</span>
+                </div>
+                <a href="offres.html" class="btn btn-sm btn-outline-porte">Détails</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 destinations populaires -->
+    <section class="py-5 section-destinations">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-2 mb-4">
+          <div>
+            <p class="section-eyebrow mb-1">Au départ de la Tunisie</p>
+            <h2 class="section-heading mb-0">4 destinations populaires</h2>
+          </div>
+          <a href="destinations.html" class="link-editorial fw-semibold">
+            Explorer les 8 destinations <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3">
+            <article class="dest-item h-100 d-flex flex-column">
+              <img src="img/dest-istanbul.svg" alt="Vue illustrée d'Istanbul, la Tour de Galata et le Bosphore" width="600" height="380" loading="lazy" class="dest-img">
+              <div class="p-3 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <h3 class="h5 fw-bold mb-0">Istanbul</h3>
+                  <span class="dest-price">dès 740 TND</span>
+                </div>
+                <p class="small text-muted-custom mb-3 flex-grow-1">
+                  Vols quotidiens sans visa pour les passeports tunisiens.
+                </p>
+                <a href="vols.html?to=Istanbul" class="btn btn-sm btn-nuit w-100">Voir les vols</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <article class="dest-item h-100 d-flex flex-column">
+              <img src="img/dest-paris.svg" alt="Illustration de Paris avec la Tour Eiffel et les immeubles haussmanniens" width="600" height="380" loading="lazy" class="dest-img">
+              <div class="p-3 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <h3 class="h5 fw-bold mb-0">Paris</h3>
+                  <span class="dest-price">dès 580 TND</span>
+                </div>
+                <p class="small text-muted-custom mb-3 flex-grow-1">
+                  Multiples liaisons quotidiennes vers Orly et Charles-de-Gaulle.
+                </p>
+                <a href="vols.html?to=Paris" class="btn btn-sm btn-nuit w-100">Voir les vols</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <article class="dest-item h-100 d-flex flex-column">
+              <img src="img/dest-rome.svg" alt="Illustration de Rome avec les arches du Colisée et les pins méditerranéens" width="600" height="380" loading="lazy" class="dest-img">
+              <div class="p-3 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <h3 class="h5 fw-bold mb-0">Rome</h3>
+                  <span class="dest-price">dès 510 TND</span>
+                </div>
+                <p class="small text-muted-custom mb-3 flex-grow-1">
+                  À 1h25 de vol depuis Tunis-Carthage pour un court séjour.
+                </p>
+                <a href="vols.html?to=Rome" class="btn btn-sm btn-nuit w-100">Voir les vols</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <article class="dest-item h-100 d-flex flex-column">
+              <img src="img/dest-dubai.svg" alt="Illustration de Dubaï avec ses gratte-ciels modernes" width="600" height="380" loading="lazy" class="dest-img">
+              <div class="p-3 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <h3 class="h5 fw-bold mb-0">Dubaï</h3>
+                  <span class="dest-price">dès 1 490 TND</span>
+                </div>
+                <p class="small text-muted-custom mb-3 flex-grow-1">
+                  Confort long-courrier au départ de Tunis et assistance visa EAU.
+                </p>
+                <a href="vols.html?to=Duba%C3%AF" class="btn btn-sm btn-nuit w-100">Voir les vols</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Pourquoi nous choisir (mise en page éditoriale en 2 colonnes) -->
+    <section class="py-5 section-engagements">
+      <div class="container">
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-5">
+            <p class="section-eyebrow text-soleil mb-1">Notre engagement</p>
+            <h2 class="section-heading text-white mb-3">Pourquoi choisir Tekup Voyage ?</h2>
+            <p class="text-light opacity-75 mb-4">
+              Une agence à taille humaine ancrée à Tunis, pensée pour répondre rapidement aux voyageurs tunisiens — étudiants, familles et professionnels — sans frais cachés.
+            </p>
+            <a href="services.html" class="btn btn-soleil fw-semibold">Découvrir nos services</a>
+          </div>
+          <div class="col-lg-7">
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <div class="engagement-item p-3 h-100">
+                  <i class="bi bi-cash-coin fs-4 text-soleil mb-2 d-inline-block" aria-hidden="true"></i>
+                  <h3 class="h6 fw-bold text-white mb-1">Tarifs affichés en TND</h3>
+                  <p class="small text-light opacity-75 mb-0">
+                    Des prix indicatifs lisibles en dinars tunisiens, avec précision des escales et durées réelles.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="engagement-item p-3 h-100">
+                  <i class="bi bi-whatsapp fs-4 text-soleil mb-2 d-inline-block" aria-hidden="true"></i>
+                  <h3 class="h6 fw-bold text-white mb-1">Réservation directe WhatsApp</h3>
+                  <p class="small text-light opacity-75 mb-0">
+                    Transmettez votre vol choisi en un clic et finalisez l'émission du billet avec un conseiller.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="engagement-item p-3 h-100">
+                  <i class="bi bi-passport fs-4 text-soleil mb-2 d-inline-block" aria-hidden="true"></i>
+                  <h3 class="h6 fw-bold text-white mb-1">Visa, hôtel et assurance</h3>
+                  <p class="small text-light opacity-75 mb-0">
+                    Préparation de dossier Schengen, Dubaï ou Omra, attestations d'assurance et réservation d'hôtel.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="engagement-item p-3 h-100">
+                  <i class="bi bi-building-check fs-4 text-soleil mb-2 d-inline-block" aria-hidden="true"></i>
+                  <h3 class="h6 fw-bold text-white mb-1">Bureau physique à Tunis</h3>
+                  <p class="small text-light opacity-75 mb-0">
+                    Accueil sur l'Avenue Habib Bourguiba du lundi au samedi pour vos paiements et documents.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Avis clients -->
+    <section class="py-5 section-avis">
+      <div class="container">
+        <div class="mb-4">
+          <p class="section-eyebrow mb-1">Retours d'expérience</p>
+          <h2 class="section-heading mb-0">Ce que disent nos voyageurs</h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <blockquote class="avis-card p-4 h-100 mb-0 d-flex flex-column justify-content-between">
+              <p class="mb-3">
+                « Tableau des vols très clair dès le départ de Tunis. J'ai envoyé ma demande sur WhatsApp pour Istanbul et reçu la confirmation de place dans l'heure. »
+              </p>
+              <footer class="small fw-semibold text-porte">
+                Amira B. — Tunis &bull; Vol Tunis &ndash; Istanbul
+              </footer>
+            </blockquote>
+          </div>
+
+          <div class="col-md-4">
+            <blockquote class="avis-card p-4 h-100 mb-0 d-flex flex-column justify-content-between">
+              <p class="mb-3">
+                « Accompagnement sérieux pour l'Omra de mes parents : hôtel bien situé à Médine et réunions d'information avant le départ à l'aéroport. »
+              </p>
+              <footer class="small fw-semibold text-porte">
+                Karim M. — Sfax &bull; Package Omra Confort
+              </footer>
+            </blockquote>
+          </div>
+
+          <div class="col-md-4">
+            <blockquote class="avis-card p-4 h-100 mb-0 d-flex flex-column justify-content-between">
+              <p class="mb-3">
+                « Nous avons pris nos billets Djerba &ndash; Paris avec assurance voyage incluse pour le dossier consulaire. Équipe disponible et réactive. »
+              </p>
+              <footer class="small fw-semibold text-porte">
+                Salma K. — Djerba &bull; Vol + Assurance Visa
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="site-footer bg-nuit text-light pt-5 pb-4 mt-5">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+        <div class="col-lg-4 col-md-6">
+          <h2 class="h5 fw-bold mb-3">Tekup<span class="text-soleil">Voyage</span></h2>
+          <p class="footer-desc mb-3">
+            Agence de voyage tunisienne basée à Tunis. Billetterie aérienne, séjours, Omra &amp; Hajj et assistance voyageur sur mesure.
+          </p>
+          <p class="small text-footer-muted mb-0">
+            Projet universitaire — TEK-UP University. Tarifs affichés en TND à titre indicatif.
+          </p>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h2 class="h6 text-uppercase fw-bold text-soleil mb-3">Coordonnées</h2>
+          <ul class="list-unstyled footer-info small mb-0">
+            <li class="mb-2"><i class="bi bi-geo-alt-fill me-2 text-soleil" aria-hidden="true"></i>18 Avenue Habib Bourguiba, 1001 Tunis</li>
+            <li class="mb-2"><i class="bi bi-clock-fill me-2 text-soleil" aria-hidden="true"></i>Lun – Ven : 08h30 – 18h30 | Sam : 09h00 – 13h00</li>
+            <li class="mb-2"><i class="bi bi-telephone-fill me-2 text-soleil" aria-hidden="true"></i><a href="tel:+21671000123" class="footer-link">+216 71 000 123</a></li>
+            <li><i class="bi bi-envelope-fill me-2 text-soleil" aria-hidden="true"></i><a href="mailto:contact@tekup-voyage.tn" class="footer-link">contact@tekup-voyage.tn</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h2 class="h6 text-uppercase fw-bold text-soleil mb-3">Liens rapides</h2>
+          <ul class="list-unstyled footer-links small mb-0">
+            <li class="mb-1"><a href="index.html" class="footer-link">Accueil</a></li>
+            <li class="mb-1"><a href="vols.html" class="footer-link">Rechercher un vol</a></li>
+            <li class="mb-1"><a href="offres.html" class="footer-link">Offres du moment</a></li>
+            <li class="mb-1"><a href="destinations.html" class="footer-link">Destinations</a></li>
+            <li class="mb-1"><a href="omra.html" class="footer-link">Omra &amp; Hajj</a></li>
+            <li class="mb-1"><a href="services.html" class="footer-link">Services</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h2 class="h6 text-uppercase fw-bold text-soleil mb-3">Réseaux sociaux</h2>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="https://wa.me/21620000123" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Contacter Tekup Voyage sur WhatsApp">
+              <i class="bi bi-whatsapp" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Page Facebook de Tekup Voyage">
+              <i class="bi bi-facebook" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Compte Instagram de Tekup Voyage">
+              <i class="bi bi-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Page LinkedIn de Tekup Voyage">
+              <i class="bi bi-linkedin" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="pt-3 d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 small text-footer-muted">
+        <span>&copy; 2026 Tekup Voyage — Tous droits réservés.</span>
+        <span>Tunis, Tunisie</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Bootstrap 5.3 (navigation mobile) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

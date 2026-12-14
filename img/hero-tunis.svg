@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Illustration architecturale d'une porte tunisienne et d'un avion au décollage">
+  <rect width="800" height="520" fill="#0c2d4a"/>
+  <!-- Soleil tunisien -->
+  <circle cx="620" cy="125" r="56" fill="#f2b134"/>
+  <!-- Horizon mer Méditerranée -->
+  <rect x="0" y="370" width="800" height="150" fill="#1f5fa8"/>
+  <rect x="0" y="370" width="800" height="6" fill="#f2b134"/>
+  <!-- Bâtiments blancs de Sidi Bou Saïd -->
+  <rect x="55" y="210" width="200" height="160" fill="#fbfaf7"/>
+  <rect x="255" y="245" width="150" height="125" fill="#ede9df"/>
+  <rect x="405" y="275" width="120" height="95" fill="#fbfaf7"/>
+  <!-- Coupole -->
+  <path d="M95 210 A55 55 0 0 1 205 210 Z" fill="#fbfaf7"/>
+  <!-- Porte tunisienne bleue en arc -->
+  <rect x="112" y="280" width="86" height="90" fill="#1f5fa8"/>
+  <path d="M112 280 A43 43 0 0 1 198 280 Z" fill="#1f5fa8"/>
+  <!-- Clous géométriques sur la porte -->
+  <circle cx="132" cy="285" r="3.5" fill="#f2b134"/>
+  <circle cx="155" cy="272" r="3.5" fill="#f2b134"/>
+  <circle cx="178" cy="285" r="3.5" fill="#f2b134"/>
+  <circle cx="132" cy="315" r="3.5" fill="#f2b134"/>
+  <circle cx="155" cy="315" r="3.5" fill="#f2b134"/>
+  <circle cx="178" cy="315" r="3.5" fill="#f2b134"/>
+  <circle cx="132" cy="345" r="3.5" fill="#f2b134"/>
+  <circle cx="155" cy="345" r="3.5" fill="#f2b134"/>
+  <circle cx="178" cy="345" r="3.5" fill="#f2b134"/>
+  <!-- Fenêtres -->
+  <rect x="285" y="275" width="32" height="44" rx="16" fill="#1f5fa8"/>
+  <rect x="342" y="275" width="32" height="44" rx="16" fill="#1f5fa8"/>
+  <rect x="445" y="302" width="36" height="42" rx="18" fill="#0c2d4a"/>
+  <!-- Trajectoire et avion stylisé -->
+  <path d="M220 155 Q405 110 565 145" fill="none" stroke="#f2b134" stroke-width="3" stroke-dasharray="8 8"/>
+  <g transform="translate(555 130) rotate(8)">
+    <polygon points="0,12 48,18 0,24 8,18" fill="#fbfaf7"/>
+    <polygon points="16,16 32,0 24,18" fill="#d4301f"/>
+    <polygon points="16,20 32,36 24,18" fill="#d4301f"/>
+  </g>
+  <!-- Vagues géométriques -->
+  <rect x="90" y="415" width="120" height="5" fill="#fbfaf7" opacity="0.45"/>
+  <rect x="310" y="445" width="180" height="5" fill="#fbfaf7" opacity="0.35"/>
+  <rect x="540" y="405" width="140" height="5" fill="#fbfaf7" opacity="0.45"/>
+</svg>
